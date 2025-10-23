@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>CU Alumni Network - Login</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <div class="login-container card">
+        <h1>🎓 CU-Connect</h1>
+        <p>Alumni Network & Professional Directory</p>
+
+        <form id="login-form" class="login-form">
+            <input type="email" id="email" placeholder="Enter your email" required autofocus />
+            <input type="password" id="password" placeholder="Enter your password" required />
+            <button type="submit" class="btn btn-primary">Login</button>
+        </form>
+
+        <div id="error-message"></div>
+
+        <hr style="margin: 30px 0; border: none; border-top: 1px solid #ddd;" />
+        <p style="font-size: 0.9rem; color: var(--text-secondary);">
+            <strong>Demo Credentials:</strong><br />
+            Email: rohan.verma@cu.com<br />
+            Password: pass123
+        </p>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

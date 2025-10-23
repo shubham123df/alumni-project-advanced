@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Alumni Directory - CU-Connect</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <header class="header-nav" id="main-header"></header>
+
+    <div class="container">
+        <h2 style="margin-top: 20px; margin-bottom: 20px;">🔍 Find Alumni</h2>
+
+        <div class="search-bar card">
+            <input
+                type="text"
+                id="search-input"
+                placeholder="Search by first or last name..."
+                onkeyup="window.handleSearch(event)"
+            />
+            <button id="search-btn" class="btn btn-primary">Search</button>
+        </div>
+
+        <div id="directory-grid" class="directory-grid">
+            <p>Loading alumni...</p>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

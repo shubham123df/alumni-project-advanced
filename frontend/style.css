@@ -1,0 +1,350 @@
+/* --- Global Styles --- */
+:root {
+  --cu-red: #d9002c;
+  --cu-blue: #004a99;
+  --linkedin-blue: #0a66c2;
+  --bg-color: #f3f2ef;
+  --card-bg: #ffffff;
+  --text-color: #333;
+  --text-secondary: #666;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  line-height: 1.6;
+}
+
+.container {
+  width: 90%;
+  max-width: 1000px;
+  margin: 20px auto;
+  padding: 0 20px;
+}
+
+a {
+  text-decoration: none;
+  color: var(--linkedin-blue);
+  font-weight: 600;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* --- Avatar (Inline Styling - No Images!) --- */
+.avatar {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-weight: bold;
+  font-size: 1.8rem;
+  border: 3px solid white;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+  flex-shrink: 0;
+}
+
+.avatar.lg {
+  width: 120px;
+  height: 120px;
+  font-size: 3.5rem;
+}
+
+/* --- Cards --- */
+.card {
+  background: var(--card-bg);
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  padding: 20px;
+  margin-bottom: 20px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+/* --- Buttons --- */
+button, .btn {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 24px;
+  font-weight: 600;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  font-family: inherit;
+}
+
+.btn-primary {
+  background-color: var(--linkedin-blue);
+  color: white;
+}
+
+.btn-primary:hover {
+  background-color: #004182;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(10, 102, 194, 0.3);
+}
+
+.btn-secondary {
+  background-color: transparent;
+  color: var(--linkedin-blue);
+  border: 2px solid var(--linkedin-blue);
+}
+
+.btn-secondary:hover {
+  background-color: #eef3f8;
+}
+
+.btn-disabled {
+  background-color: #e8e8e8;
+  color: #999;
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+.btn-disabled:hover {
+  background-color: #e8e8e8;
+  transform: none;
+}
+
+/* --- Login Page --- */
+.login-container {
+  max-width: 400px;
+  margin: 80px auto;
+  text-align: center;
+}
+
+.login-container h1 {
+  color: var(--cu-blue);
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+}
+
+.login-container p {
+  color: var(--text-secondary);
+  margin-bottom: 30px;
+}
+
+.login-form input {
+  width: 100%;
+  padding: 12px 15px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 1rem;
+  transition: border-color 0.2s;
+}
+
+.login-form input:focus {
+  outline: none;
+  border-color: var(--linkedin-blue);
+  box-shadow: 0 0 0 3px rgba(10, 102, 194, 0.1);
+}
+
+.login-form button {
+  width: 100%;
+  margin-top: 10px;
+}
+
+#error-message {
+  color: var(--cu-red);
+  font-weight: 600;
+  margin-top: 15px;
+  display: none;
+}
+
+#error-message.show {
+  display: block;
+}
+
+/* --- Header Navigation --- */
+.header-nav {
+  background: var(--card-bg);
+  border-bottom: 1px solid #ddd;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.nav-container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 0 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 60px;
+}
+
+.nav-logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: var(--cu-blue);
+}
+
+.nav-links {
+  display: flex;
+  gap: 30px;
+  align-items: center;
+}
+
+.nav-links a {
+  color: var(--text-secondary);
+  font-weight: 600;
+  transition: color 0.2s;
+}
+
+.nav-links a:hover {
+  color: var(--text-color);
+  text-decoration: none;
+}
+
+#logout-btn {
+  cursor: pointer;
+  color: var(--cu-red);
+}
+
+#logout-btn:hover {
+  color: #b30024;
+}
+
+/* --- Directory Page --- */
+.search-bar {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 30px;
+}
+
+.search-bar input {
+  flex: 1;
+  padding: 12px 15px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 1rem;
+}
+
+.search-bar button {
+  padding: 12px 30px;
+}
+
+.directory-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 20px;
+}
+
+.alumni-card {
+  display: flex;
+  gap: 15px;
+  align-items: flex-start;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.alumni-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.alumni-card .info {
+  flex: 1;
+  min-width: 0;
+}
+
+.alumni-card h3 {
+  margin: 0 0 5px 0;
+  font-size: 1.1rem;
+}
+
+.alumni-card .info p {
+  margin: 0;
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+}
+
+/* --- Profile Page --- */
+.profile-header-card {
+  margin-bottom: 30px;
+}
+
+.profile-header {
+  display: flex;
+  gap: 30px;
+  align-items: flex-start;
+}
+
+.profile-info h1 {
+  margin: 0 0 8px 0;
+  font-size: 2rem;
+  color: var(--text-color);
+}
+
+.profile-info p {
+  margin: 5px 0;
+  font-size: 1rem;
+  color: var(--text-secondary);
+}
+
+.profile-actions {
+  margin-top: 20px;
+  display: flex;
+  gap: 10px;
+}
+
+.profile-section h2 {
+  border-bottom: 2px solid var(--linkedin-blue);
+  padding-bottom: 12px;
+  margin-bottom: 20px;
+  color: var(--cu-blue);
+  font-size: 1.3rem;
+}
+
+.experience-item {
+  border-bottom: 1px solid #eee;
+  padding: 20px 0;
+}
+
+.experience-item:last-child {
+  border-bottom: none;
+}
+
+.experience-item h3 {
+  margin: 0 0 5px 0;
+  font-size: 1.1rem;
+}
+
+.experience-item p {
+  margin: 3px 0;
+  color: var(--text-secondary);
+}
+
+.mutual-info {
+  font-size: 0.95rem;
+  color: var(--text-secondary);
+}
+
+/* --- Responsive --- */
+@media (max-width: 768px) {
+  .profile-header {
+    flex-direction: column;
+  }
+  
+  .directory-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .nav-links {
+    gap: 15px;
+  }
+}

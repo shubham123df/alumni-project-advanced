@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Alumni Profile - CU-Connect</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <header class="header-nav" id="main-header"></header>
+
+    <div class="container">
+        <div class="card profile-header-card">
+            <div class="profile-header">
+                <div class="avatar lg" id="profile-avatar">👤</div>
+                <div class="profile-info">
+                    <h1 id="profile-name">Loading...</h1>
+                    <p id="profile-headline">...</p>
+                    <p id="profile-location">...</p>
+                    <div class="profile-actions" id="profile-actions-container"></div>
+                </div>
+            </div>
+
+            <hr style="margin: 20px 0; border: none; border-top: 1px solid #ddd;" />
+
+            <div style="margin-top: 15px;">
+                <h3 style="margin: 0 0 10px 0; color: var(--linkedin-blue)">🤝 Mutual Connections</h3>
+                <p id="mutual-count" class="mutual-info">Loading...</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <h2>💼 Work Experience</h2>
+            <div id="experience-list">
+                <p>Loading experience...</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
